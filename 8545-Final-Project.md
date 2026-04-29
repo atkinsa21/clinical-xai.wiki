@@ -24,6 +24,12 @@ Lastly, I am hoping to demonstrate this with an example dataset in `clinicalxai/
 
 ## Final Project Documentation
 ### Part A - What Was Completed
+I was able to complete most, if not all, of the features I had hoped to have in my package. I was able to implement the remaining features listed in last week's [status update](https://github.com/atkinsa21/clinical-xai/wiki/8545-Final-Project/_edit#for-next-week), which included implementing the plotting/metrics functions, feature variable ethical flagging, formatting/exporting an html file, and the demo notebook with example dataset. 
+
+i. **What Was Deferred:**
+* In the long run, I want to use this as a GitHub Action, so the XAI report can be created automatically.
+* My package is limited to only sklearn binary classification models, so next I would want to implement more explainer classes (like XGBoost, Regression, Random Forest Classifiers, etc.). This is only because `SHAP` handles each model's value calculations separately, and my package would need to be able to handle that as well.
+* Once I feel comfortable enough with error handling, html layout configuration, and including more explainer options, I will publish my package to PyPI and upgrade the version to 1.0.0 to be available for public use. 
 
 ### Part B - Steps to Build
 Since I was able to publish my package to TestPyPI, installing my package is very simple since users do not need to manually build the wheel/sdist artifacts or install any required dependencies (See Install section in README for details).
